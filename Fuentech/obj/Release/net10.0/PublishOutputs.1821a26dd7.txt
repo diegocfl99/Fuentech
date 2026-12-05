@@ -1,0 +1,8 @@
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\Fuentech.exe
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\appsettings.Development.json
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\appsettings.json
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\Fuentech.dll
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\Fuentech.deps.json
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\Fuentech.runtimeconfig.json
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\Fuentech.pdb
+C:\Users\diegu\source\repos\Fuentech\Fuentech\obj\Release\net10.0\PubTmp\Out\MySqlConnector.dll
